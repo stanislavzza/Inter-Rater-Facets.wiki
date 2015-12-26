@@ -1,4 +1,4 @@
-# Welcome to the _Inter-Rater Facets_ wiki!
+# Introduction to _Inter-Rater Facets_
 
 IRF is a R/Shiny application (for installation instructions, see the READ.ME file in the distribution) intended to help with the analysis of discrete data where we have multiple perspectives on the same subject. This could include product reviews, course evaluations of teachers, or rubric ratings of some object of study, where multiple raters assign scores. The usefulness of the software is in providing detail about how well the ratings agree with one another (i.e. how well we can distinguish them from random numbers), and specifically where within the rating scale we find strengths and weaknesses. 
 
