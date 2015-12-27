@@ -1,1 +1,6 @@
-Welcome to the Inter-Rater wiki!
+Welcome to the Inter-Rater Facets wiki! This project came out of trying to give good feedback to users of assessment data, who often had rubric ratings they didn't know what to do with. One thing we can do is evaluate the reliability of the ratings by calculating rater agreement. Unfortunately, the statistics I could find, like the Cohen or Fleiss Kappa, or any number of others, only gives one number for the whole data set, and it was hard to find that useful. This app gives conditional reports that tunnel down to the level of individual response choices (like "strongly agree") and the interactions between these. It may be that a rating scale has good agreement on the ends, where exceptional cases are categorized, but muddy in the middle. With use, it becomes easy to spot these and other patterns of rater agreement, and to investigate the data in a detailed way that's not possible with a single index.
+
+Thanks to Josie Welsh for her collaboration on the first version of this software, to Joe Moxley for a great data set to test with, and to the long list of other people I've bugged to give me data to try out.
+
+David Eubanks
+deubanks.office@gmail.com
