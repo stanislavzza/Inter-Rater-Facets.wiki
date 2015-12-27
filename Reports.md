@@ -25,7 +25,7 @@ Notice the numbers across the top and along the right side. Those are the rating
 
 ![Facets with perfect agreement](http://i.imgur.com/uZDC2Pp.png)
 
-Notice that the way the facets are designed, the main diagonal from top left to bottom right shows all the comparisons that differ by one rating: 1 vs 2, 2 vs 3, 3 vs 4, and 4 vs 5. Take a look at the Kappas for these: .13, .08. .07, .09. Again we see better differentiation at the bottom than the top. The second diagonal shows the differences of two: 1 vs 3, 2 vs 4, and 3 vs 5. Because we are now two apart, we would hope to see more differentiation than before, translating into larger Kappas, and we do: .18, .16, .13. These are a long way from perfect, signified by Kappa = 1, but we already knew that from the expected vs actual graph. 
+Notice that the way the facets are designed, the main diagonal from top left to bottom right shows all the comparisons that differ by one rating: 1 vs 2, 2 vs 3, 3 vs 4, and 4 vs 5. Take a look at the Kappas for these in the product rating facets: .13, .08. .07, .09. Again we see better differentiation at the bottom than the top. The second diagonal shows the differences of two: 1 vs 3, 2 vs 4, and 3 vs 5. Because we are now two apart, we would hope to see more differentiation than before, translating into larger Kappas, and we do: .18, .16, .13. These are a long way from perfect, signified by Kappa = 1, but we already knew that from the expected vs actual graph. 
 
 As we continue the separation distance, we see increasing Kappas, up to 1 vs 5 at K = .27. This is based on a sample, and we might get a slightly different answer if we regenerate the graph. Running it with all half-million ratings is possible, but it takes a while. 
 
