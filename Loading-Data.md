@@ -1,7 +1,6 @@
 IRF relies on data in a comma-separated format. At present there are three types of data that are meaningful in the analysis IRF can perform: subject IDs, outcome names, and rating data. Any of these can be numerical or nominal data (quoted or unquoted characters or character strings).  Other types of data, such as a rater ID, can be included, but are not used. The data are expected to be in columns with the same number of rows, making a rectangle, and with column headers. The columns can be in any order. The program will "fix" any column names that do not fit R's naming convention, e.g. by replacing spaces with dots. These data elements can be arranged in three ways.
 
-Rating data can include blanks, which must be encoded as empty data (two commas with nothing between, like '').  Some systems encode blanks as zeros or other characters like "NULL". Those will have to be replaced with emptiness before loading the data into IRF.
-
+Rating data can include blanks, which must be encoded as empty data (two commas with nothing between, like '').  This means that you don't have to have the same number of raters per subject, which is very handy. Some systems encode blanks as zeros or other characters like "NULL". Those will have to be replaced with emptiness before loading the data into IRF.
 
 
 There are several sample files included with the source code in the sample/ directory:
