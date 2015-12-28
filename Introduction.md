@@ -6,7 +6,7 @@ For example, here's some real rating data on a five point (0-4) scale, with one 
 
 ![Bar graph showing actual vs expected match rates](http://i.imgur.com/BwoMJe8.png) 
 
-The bars in the graph show the actual asymptotic match rates in the data, and the plus signs mark where we would expect the rates to be if the ratings were randomly assigned from the given distribution of ratings. The percentage at the top shows the increase of actuals over expected. We generally want high rater agreement so we want to see large numbers at the top. Here we see good positive numbers at the right of the scale, but not at the left. For the zero and one ratings, our raters are agreeing at a rate no better than chance. In this case, it is likely a consequence of the way the lower end of the rating rubric is described, and that will be fixed next time around. 
+The bars in the graph show the actual rater agreement frequencies for each response category, and the plus signs mark where we would expect the rates to be if the ratings were randomly assigned from the given distribution of ratings. The percentage at the top shows the increase of actuals over expected. We generally want high rater agreement so we want to see large numbers at the top. Here we see good positive numbers at the right of the scale, but not at the left. For the zero and one ratings, our raters are agreeing at a rate no better than chance. In this case, it is likely a consequence of the way the lower end of the rating rubric is described, and that will be fixed next time around. 
 
 This is great information, but we can take an even more detailed look by comparing ratings from each category 0-4 to each other one. 
 
@@ -17,6 +17,10 @@ This graph consists of facets that compare one rating value to another, such as 
 By design, the facets along the main diagonal (top left to bottom right) show the agreement between _adjacent_ ratings. In the case of ordinal ratings, which these are, this is meaningful because we would expect the raters to have a harder time distinguishing between 3 and 4 than they do between 2 and 4. We can see this comparison in the bottom right two graphs. Use the K (kappa) statistic for a rough guide as to the effect size of the raters over randomness. K increases from .42 to .64 as we move from separation by one to separation by two. We want to see this for ratings that are working well. 
 
 On the other hand, we see a problem at the top of the facet graphs in that 1 versus 2 and 1 versus 3 are distinguishing cases no better than random (the p-value being large tells us these are not distinguishable from random). This reiterates what we found in the previous graph, but with more detail. 
+
+See the Reports page in the wiki for more information.
+
+
 
 
 
