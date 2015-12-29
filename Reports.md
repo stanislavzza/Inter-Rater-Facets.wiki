@@ -9,11 +9,11 @@ We can see that the users are handing out more five-star reviews than anything e
 
 Using the Fleiss Kappa formula, we compute the conditional match rates for each rating assignment, and compare this to the "null hypothesis" where ratings are just drawn randomly from the distribution in the first graph above. 
 
-![Expected vs Actual match rates](http://i.imgur.com/EVchVlR.png)
+![Expected vs Actual match rates](http://i.imgur.com/Kzmiy81.png)
 
 The black plus sign is where we would expect random match rates to be, and the bars of the graph are the actuals. The difference in raw percentages is shown at the top, along with the kappa for the rating. The percentage is more interesting than kappa much of the time, because the latter is a ratio with each of these rating categories having a different denominator. 
 
-At the upper end, even though lots of five-star ratings are happening, we don't see much excess agreement--only 6% above random. At the lower end, we have more than double that. There is still a much better chance that if I rate the product with five stars, that a randomly-chosen other rater will agree with me. But this is largely due to the fact that most people just give five stars. There is some evidence that raters are more discerning when assigning one star than they are when assigning five.
+At the upper end, even though lots of five-star ratings are happening, we don't see much excess agreement--only 3% above random. At the lower end, we have more than double that. There is still a much better chance that if I rate the product with five stars, that a randomly-chosen other rater will agree with me. But this is largely due to the fact that most people just give five stars. There is some evidence that raters are more discerning when assigning one star than they are when assigning five.
 
 ## Facets
 
@@ -29,6 +29,6 @@ Notice that the way the facets are designed, the main diagonal from top left to 
 
 As we continue the separation distance, we see increasing Kappas, up to 1 vs 5 at K = .27. This is based on a sample, and we might get a slightly different answer if we regenerate the graph. Running it with all half-million ratings is possible, but it takes a while. 
 
-If we want, we can zoom in on one of the facets using the selector to choose the two rating values we want to compare.
+If we want, we can zoom in on one of the facets using the selector to choose the two rating values we want to compare. The graph below was based on a smaller number of samples, which has a lower K.
 
-![Zoomed facet](http://i.imgur.com/9fp8sje.png)
+![Zoomed facet](http://i.imgur.com/ej9AgJN.png)
