@@ -8,7 +8,7 @@ For example, here's some real rating data on a five point (0-4) scale, with one 
 
 The bars in the graph show the actual rater agreement frequencies for each response category, and the plus signs mark where we would expect the rates to be if the ratings were randomly assigned from the given distribution of ratings. The percentage at the top shows the increase of actuals over expected. We generally want high rater agreement so we want to see large numbers at the top. Here we see good positive numbers at the right of the scale, but not at the left. For the zero and one ratings, our raters are agreeing at a rate no better than chance. In this case, it is likely a consequence of the way the lower end of the rating rubric is described, and that will be fixed next time around. 
 
-This is great information, but we can take an even more detailed look by comparing ratings from each category 0-4 to each other one. 
+This is great information, but we can take an even more detailed look by comparing ratings from each category 0-4 to each other one. The method used to do this is based on ["A Geometric Approach to Conditional Inter-Rater Agreement"](https://dl.dropboxusercontent.com/u/31786941/InterRaterFacets.pdf).
 
 ![Facets graph showing comparisons of each outcome to each other outcome.](http://i.imgur.com/mh18wlM.png)
 
