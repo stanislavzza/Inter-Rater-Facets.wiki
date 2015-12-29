@@ -32,3 +32,5 @@ As we continue the separation distance, we see increasing Kappas, up to 1 vs 5 a
 If we want, we can zoom in on one of the facets using the selector to choose the two rating values we want to compare. The graph below was based on a smaller number of samples, which has a lower K.
 
 ![Zoomed facet](http://i.imgur.com/ej9AgJN.png)
+
+Notice how the zoomed view spreads out the graph so we can see it better, in addition to making larger. The scale remains the same, though, and represents the relative frequency of the two ratings. In this case, there are relatively few ratings of one star compared to five-star ratings.
