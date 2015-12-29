@@ -1,3 +1,5 @@
+If you download the Git repository, it comes with a folder of small data sets to try out. Below you can find links to larger sets of ratings selected from public sources.
+
 For each of the data sets below, a higher number means a more favorable rating.
 
 ### On-Demand Video Ratings
