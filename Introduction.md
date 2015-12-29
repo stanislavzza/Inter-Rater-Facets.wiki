@@ -18,7 +18,7 @@ By design, the facets along the main diagonal (top left to bottom right) show th
 
 On the other hand, we see a problem at the top of the facet graphs in that 1 versus 2 and 1 versus 3 are distinguishing cases no better than random (the p-value being large tells us these are not distinguishable from random). This reiterates what we found in the previous graph, but with more detail. 
 
-See the Reports page in the wiki for more information.
+See the [Reports page](https://github.com/stanislavzza/Inter-Rater/wiki/Reports) in the wiki for more information.
 
 
 
