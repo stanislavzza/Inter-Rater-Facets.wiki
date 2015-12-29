@@ -11,6 +11,6 @@ This comes from [a public source](http://www.ieor.berkeley.edu/~goldberg/jester-
 [Download File 4Mb](https://www.dropbox.com/s/ok7l14k5haxj8lr/JokeRatings.csv?dl=0)
 
 ### Book Ratings
-This file comes from [a public source](http://www2.informatik.uni-freiburg.de/~cziegler/BX/) and contains ratings from 1-10 for books, which I have normalized to a nearly uniform distribution with 6 levels. 
+This file comes from [a public source](http://www2.informatik.uni-freiburg.de/~cziegler/BX/) and contains ratings from 1-10 for books, which I have normalized to a nearly uniform distribution with 6 levels. Use the first data option, with ISBN as the subject ID.
 
 [Download File 10Mb](https://www.dropbox.com/s/7wbrvgi18xunll5/BookRatings.csv?dl=0)
