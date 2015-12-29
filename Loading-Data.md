@@ -14,9 +14,9 @@ There are several sample files included with the source code in the sample/ dire
 ### Type 1. Objectives in Columns
 This format must have a subject column and any number of objective columns with ratings under each, like:
 
-SubjectID,Outcome1,Outcome2
-S1234,2,3
-S1234,2,4
+    SubjectID,Outcome1,Outcome2
+    S1234,2,3
+    S1234,2,4
 
 Note that subject IDs will need to be repeated if there is going to be any possibility of rater agreement. 
 
@@ -26,9 +26,9 @@ With this data type, you will need to specify the column that holds the subject 
 ### Type 2. Raters in Columns
 This format doesn't have to have a subject ID column; one will be automatically generated under the assumption that each row is a unique subject. If you do provide a subject ID column, that will be used instead. This is a 'wide' format like type 1, but with raters across the top:
 
-Optional_SubjectID,Rater1,Rater2
-S1234,2,3
-S1235,2,4
+    Optional_SubjectID,Rater1,Rater2
+    S1234,2,3
+    S1235,2,4
 
 ![Type 2 upload](http://i.imgur.com/G5hx98d.png)
 
@@ -38,14 +38,14 @@ By the nature of this data type, you can only have one outcome, which will show 
 ### Type 3. Narrow format
 You may have data that has one piece of information in each row, including a subject ID, the name of an outcome, and a rating for that outcome, looking like this:
 
-SubjectID,OutcomeName,Rating
-S1234,Writing,2
-S1234,Speaking,3
+    SubjectID,OutcomeName,Rating
+    S1234,Writing,2
+    S1234,Speaking,3
 
 As with Type 1 data, subjects will appear more than once if we are to calculate agreement. Presumably at least some of the data has repeated ratings by different raters, that might look like:
 
-S1234,Writing,2
-S1234,Writing,3
+    S1234,Writing,2
+    S1234,Writing,3
 
 ![](http://i.imgur.com/6CK54h3.png)
 
