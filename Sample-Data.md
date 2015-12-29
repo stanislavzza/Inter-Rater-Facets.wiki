@@ -1,0 +1,16 @@
+For each of the data sets below, a higher number means a more favorable rating.
+
+### On-Demand Video Ratings
+This is a public data set of reviews from Amazon.com. Choose the first data option, with ProductID as the subject ID.
+
+[Download File 8Mb](https://www.dropbox.com/s/61r9j2khr1hztk2/VideoRatings.csv?dl=0)
+
+### Joke Ratings
+This comes from [a public source](http://www.ieor.berkeley.edu/~goldberg/jester-data/), and comprises 100 jokes rated by thousands of raters on a -10 to +10 scale. I have normalized these to a 5-point scale and put it in a rater format (second option when you upload, with no ID).
+
+[Download File 4Mb](https://www.dropbox.com/s/ok7l14k5haxj8lr/JokeRatings.csv?dl=0)
+
+### Book Ratings
+This file comes from [a public source](http://www2.informatik.uni-freiburg.de/~cziegler/BX/) and contains ratings from 1-10 for books, which I have normalized to a nearly uniform distribution with 6 levels. 
+
+[Download File 10Mb](https://www.dropbox.com/s/7wbrvgi18xunll5/BookRatings.csv?dl=0)
