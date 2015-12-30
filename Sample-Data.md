@@ -24,3 +24,10 @@ This one is fascinating, especially if you've looked at the previous data sets. 
 
 [Download ratings with the original 10-point scale 7Mb](https://www.dropbox.com/s/wonb0fbspoyyynn/OnlineDating10.csv?dl=0)
 
+### Movie Ratings
+This is a set of about a million movie ratings, with large multiplicities of raters, making it a great data set to understand agreement on movies. The source is [here.](http://grouplens.org/datasets/movielens/). These are five-point ratings, with five being the most favorable. Use the first data load option and select MovieID as the subject ID.
+
+[Download large data set 12Mb](https://www.dropbox.com/s/0osue9zb3ca55rw/movieRatings.csv?dl=0)
+
+[Download 50K ratings 600Kb](https://www.dropbox.com/s/ndi9z51an5i6jxq/moveRatingsSm.csv?dl=0)
+
