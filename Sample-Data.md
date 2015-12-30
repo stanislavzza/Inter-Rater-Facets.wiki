@@ -27,6 +27,10 @@ This one is fascinating, especially if you've looked at the previous data sets. 
 ### Movie Ratings
 This is a set of about a million movie ratings, with large multiplicities of raters, making it a great data set to understand agreement on movies. The source is [here.](http://grouplens.org/datasets/movielens/). These are five-point ratings, with five being the most favorable. Use the first data load option and select MovieID as the subject ID.
 
+If we look at the raters in this data set to see what their average chance it to match other raters for a given movie, the distribution looks nice. A report on the app like this would be nice in order to assess the quality of individual raters, but it can be very slow for a large data set.
+
+![Average probability a rater will match other raters for the same movie.](http://i.imgur.com/omnpuZH.png)
+
 [Download large data set 12Mb](https://www.dropbox.com/s/0osue9zb3ca55rw/movieRatings.csv?dl=0)
 
 [Download 50K ratings 600Kb](https://www.dropbox.com/s/ndi9z51an5i6jxq/moveRatingsSm.csv?dl=0)
