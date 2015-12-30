@@ -20,7 +20,7 @@ This file comes from [a public source](http://www2.informatik.uni-freiburg.de/~c
 ### Online Dating Profile Ratings
 This one is fascinating, especially if you've looked at the previous data sets. The source is [here](http://www.occamslab.com/petricek/data/). I've taken a 500,000 sample from their 17 million. When you load it, use the first data option and select 'SubjectID'. There are two files--one normalized to a five point rating, and the original 10 point version.
 
-[Download normalized 5-point scale](https://www.dropbox.com/s/owcfu11hoynp6ga/OnlineDating.csv?dl=0)
+[Download normalized 5-point scale 7Mb](https://www.dropbox.com/s/owcfu11hoynp6ga/OnlineDating.csv?dl=0)
 
-[Download ratings with the original 10-point scale](https://www.dropbox.com/s/wonb0fbspoyyynn/OnlineDating10.csv?dl=0)
+[Download ratings with the original 10-point scale 7Mb](https://www.dropbox.com/s/wonb0fbspoyyynn/OnlineDating10.csv?dl=0)
 
