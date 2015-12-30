@@ -16,3 +16,11 @@ This comes from [a public source](http://www.ieor.berkeley.edu/~goldberg/jester-
 This file comes from [a public source](http://www2.informatik.uni-freiburg.de/~cziegler/BX/) and contains ratings from 1-10 for books, which I have normalized to a nearly uniform distribution with 6 levels. Use the first data option, with ISBN as the subject ID.
 
 [Download File 10Mb](https://www.dropbox.com/s/7wbrvgi18xunll5/BookRatings.csv?dl=0)
+
+### Online Dating Profile Ratings
+This one is fascinating, especially if you've looked at the previous data sets. The source is [here](http://www.occamslab.com/petricek/data/). I've taken a 500,000 sample from their 17 million. When you load it, use the first data option and select 'SubjectID'. There are two files--one normalized to a five point rating, and the original 10 point version.
+
+[Download normalized 5-point scale](https://www.dropbox.com/s/owcfu11hoynp6ga/OnlineDating.csv?dl=0)
+
+[Download ratings with the original 10-point scale](https://www.dropbox.com/s/wonb0fbspoyyynn/OnlineDating10.csv?dl=0)
+
