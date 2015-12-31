@@ -19,18 +19,22 @@ At the upper end, even though lots of five-star ratings are happening, we don't 
 
 On the Facets tab, large files will cause a slider to pop up to ask how many samples we want to use. This is to save time for large data sets like this one. The graph that appears shows all the comparisons between possible ratings. 
 
-![Rating facets graph](http://i.imgur.com/FYGUpoD.png)
+![Rating facets graph](http://i.imgur.com/GqiwZlx.png)
 
 Notice the numbers across the top and along the right side. Those are the rating choices--one to five stars. By cross-indexing them, we can see the combination of the pair of ratings. For example, the lower right graph compares four-star ratings to five-star ratings. The darker, broken, line is the actual ratings, with one dot per product. Under it is a thin solid line that contrasts what random ratings would look like. The further above the thin line the ratings are, the more non-random agreement there is. If all agreements were perfect, they would look like this (from the "perfect.csv" file in the Samples folder).
 
-![Facets with perfect agreement](http://i.imgur.com/uZDC2Pp.png)
+![Facets with perfect agreement](http://i.imgur.com/K02E9IT.png)
 
 Notice that the way the facets are designed, the main diagonal from top left to bottom right shows all the comparisons that differ by one rating: 1 vs 2, 2 vs 3, 3 vs 4, and 4 vs 5. Take a look at the Kappas for these in the product rating facets: .13, .08. .07, .09. Again we see better differentiation at the bottom than the top. The second diagonal shows the differences of two: 1 vs 3, 2 vs 4, and 3 vs 5. Because we are now two apart, we would hope to see more differentiation than before, translating into larger Kappas, and we do: .18, .16, .13. These are a long way from perfect, signified by Kappa = 1, but we already knew that from the expected vs actual graph. 
 
 As we continue the separation distance, we see increasing Kappas, up to 1 vs 5 at K = .27. This is based on a sample, and we might get a slightly different answer if we regenerate the graph. Running it with all half-million ratings is possible, but it takes a while. 
 
-If we want, we can zoom in on one of the facets using the selector to choose the two rating values we want to compare. The graph below was based on a smaller number of samples, which has a lower K.
+If we want, we can zoom in on one of the facets using the selector to choose the two rating values we want to compare. The graph below was based on a larger number of samples.
 
-![Zoomed facet](http://i.imgur.com/ej9AgJN.png)
+![Zoomed facet](http://i.imgur.com/0xMqea1.png)
 
 Notice how the zoomed view spreads out the graph so we can see it better, in addition to making larger. The scale remains the same, though, and represents the relative frequency of the two ratings. In this case, there are relatively few ratings of one star compared to five-star ratings.
+
+## Kappa
+
+Each of the reports on rater agreement includes a kappa statistic. On the distribution tab, the title of the report includes a kappa for the whole distribution, based on the [Fleiss formula.](https://en.wikipedia.org/wiki/Fleiss%27_kappa). Within the bars of the graph there are conditional reports for each rating choice. These are calculated with a slightly different formula in order to focus on one outcome choice at a time, with the code based on the R [library(irr)](https://cran.r-project.org/web/packages/irr/irr.pdf). In the facets report, a different kappa is calculated, using the method describe in [this paper](https://dl.dropboxusercontent.com/u/31786941/InterRaterFacets.pdf). In all cases, the kappa is a _relative_ measure of agreement, comparing the actual level to what we might expect given random ratings. These random ratings that form the comparison set are drawn from the distribution of the actual ratings, so that if, say, the 5 rating occurs more often than the 1 rating, this is taken into account. This is in contrast to random ratings that are drawn from a uniform distribution, e.g. 20% chance for each of 1 to 5. 
