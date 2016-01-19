@@ -17,6 +17,9 @@ install.packages(c("shiny","tidyr","ggplot2"))
 
 Now use the File menu to find and open ui.R in the InterRaterFacets folder. Look for a green arrow with "Run App" near the top of the screen. Click that to run the app.
 
+# Citation
+Please cite DOI 10.5281/zenodo.44999 if you publish work based on this software.
+
 ## Acknowledgements
 
 Thanks to Josie Welsh for her collaboration on the first version of this software, to Joe Moxley for a great data set to test with, and to the long list of other people I've bugged to give me data to try out. 
