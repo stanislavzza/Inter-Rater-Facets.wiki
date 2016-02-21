@@ -1,6 +1,15 @@
 If you download the Git repository, it comes with a folder of small data sets to try out. Below you can find links to larger sets of ratings selected from public sources.
 
-For each of the data sets below, a higher number means a more favorable rating.
+### Supreme Court Rulings
+This is a simplified version of the data found at [the supreme court database](http://supremecourtdatabase.org/data.php). I filtered out all the votes except 1 and 2 codes, which mean voted with the majority or dissented. This coding is a problem because it has distributional properties built in (there will necessarily be more 1s than 2s), so for each case I randomly switched the 1 and 2 codes to break that dependency. Each case is unique, and we can interpret the mapped codes as voting one way or another, without being attached to the majority or not. 
+
+[Download File 522KB](https://www.dropbox.com/s/h8qbx6omtdgg5pc/voteSimple.csv?dl=0)
+
+This is an interesting dataset, because it may represent a benchmark for decision-making by highly trained and competent judges in a very complex domain. The agreement is quite good.
+
+![SCOTUS Simplified voting agreement](https://www.dropbox.com/s/fa8jyukfwxx23h7/voting.png?dl=0)
+
+**For each of the data sets below, a higher number means a more favorable rating.**
 
 ### On-Demand Video Ratings
 This is a public data set of reviews from Amazon.com. Choose the first data option, with ProductID as the subject ID.
@@ -34,4 +43,3 @@ If we look at the raters in this data set to see what their average chance it to
 [Download large data set 12Mb](https://www.dropbox.com/s/0osue9zb3ca55rw/movieRatings.csv?dl=0)
 
 [Download 50K ratings 600Kb](https://www.dropbox.com/s/ndi9z51an5i6jxq/moveRatingsSm.csv?dl=0)
-
