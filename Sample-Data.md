@@ -7,7 +7,7 @@ This is a simplified version of the data found at [the supreme court database](h
 
 This is an interesting dataset, because it may represent a benchmark for decision-making by highly trained and competent judges in a very complex domain. The agreement is quite good.
 
-![SCOTUS Simplified voting agreement](https://www.dropbox.com/s/fa8jyukfwxx23h7/voting.png?dl=0)
+![SCOTUS voting agreement](http://i.imgur.com/frDLolc.png)
 
 **For each of the data sets below, a higher number means a more favorable rating.**
 
