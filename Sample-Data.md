@@ -1,14 +1,5 @@
 If you download the Git repository, it comes with a folder of small data sets to try out. Below you can find links to larger sets of ratings selected from public sources.
 
-### Supreme Court Rulings
-This is a simplified version of the data found at [the supreme court database](http://supremecourtdatabase.org/data.php). I filtered out all the votes except 1 and 2 codes, which mean voted with the majority or dissented. This coding is a problem because it has distributional properties built in (there will necessarily be more 1s than 2s), so for each case I randomly switched the 1 and 2 codes to break that dependency. Each case is unique, and we can interpret the mapped codes as voting one way or another, without being attached to the majority or not. 
-
-[Download File 522KB](https://www.dropbox.com/s/h8qbx6omtdgg5pc/voteSimple.csv?dl=0)
-
-This is an interesting dataset, because it may represent a benchmark for decision-making by highly trained and competent judges in a very complex domain. The agreement is quite good.
-
-![SCOTUS voting agreement](http://i.imgur.com/frDLolc.png)
-
 **For each of the data sets below, a higher number means a more favorable rating.**
 
 ### On-Demand Video Ratings
